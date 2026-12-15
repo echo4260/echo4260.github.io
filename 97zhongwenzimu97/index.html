@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>97中文字幕97_中文字幕资源_字幕组爱好交流</title>
+<meta name="description" content="97中文字幕97官方站点，汇集影视中文字幕、字幕规范与字幕组协作资讯，提供97中文字幕97资源的检索、分类与交流，助你轻松看懂原声影视。">
+<meta name="keywords" content="97中文字幕97,中文字幕,字幕资源,字幕组,影视字幕">
+<meta property="og:title" content="97中文字幕97_中文字幕资源_字幕组爱好交流">
+<meta property="og:description" content="97中文字幕97官方站点，汇集影视中文字幕、字幕规范与字幕组协作资讯。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2b4f7c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b4f7c;
+  --brand-2:#3f7bb8;
+  --brand-soft:#e8f0f9;
+  --accent:#d0742b;
+  --accent-soft:#fdf1e4;
+  --ink:#1b2733;
+  --ink-2:#44576b;
+  --line:#d7e1ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(27,39,51,.08);
+  --shadow-hover:0 14px 34px rgba(27,39,51,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92%);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,249,252,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a.is-active{background:var(--brand);color:#fff}
+
+/* search */
+.search-wrap{display:flex;align-items:center;gap:.4rem;margin-left:auto}
+.search-input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:var(--card);color:var(--ink);width:11rem;
+}
+.search-input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,123,184,.18)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.5rem 1.1rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-1px);box-shadow:0 8px 20px rgba(43,79,124,.28)}
+.btn-ghost{background:var(--card);color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-1px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#b96222;color:#fff;text-decoration:none;transform:translateY(-1px)}
+.btn-small{padding:.32rem .8rem;font-size:.85rem}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1f3a5f 0%,#2b4f7c 45%,#3f7bb8 100%);
+  color:#fff;padding:3.4rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-12%;width:46vw;height:46vw;max-width:520px;max-height:520px;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.20),rgba(255,255,255,0) 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.25;margin:0 0 .8rem;font-weight:800;letter-spacing:.5px}
+.hero .subtitle{font-size:clamp(.95rem,2.1vw,1.08rem);color:#dceaf7;margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:800;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#bcd3e8}
+.hero-figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);transform:rotate(1.2deg)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+.section{padding:3.2rem 0}
+.section-alt{background:#fff}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);
+  background:var(--accent-soft);padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.2rem 0 .6rem;font-weight:800;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+h3{font-size:1.1rem;margin:.3rem 0 .5rem;font-weight:700;line-height:1.5}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c2d4e8}
+.card figure{margin:0;overflow:hidden;background:var(--brand-soft)}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem;line-height:1.75}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2);margin-top:auto;align-items:center}
+.tag{
+  background:var(--brand-soft);color:var(--brand);padding:.12rem .6rem;border-radius:999px;
+  font-size:.76rem;font-weight:600;
+}
+.tag.accent{background:var(--accent-soft);color:#a95a17}
+
+/* filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.38rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* actions row */
+.card-actions{display:flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem;border-top:1px solid var(--line);background:#fbfdff}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:transparent;border:1px solid transparent;
+  border-radius:999px;padding:.28rem .65rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .2s ease,color .2s ease;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand)}
+.act.is-on{color:var(--accent);font-weight:700;background:var(--accent-soft)}
+.act.is-saved{color:var(--brand);font-weight:700;background:var(--brand-soft)}
+
+/* feature list */
+.feature-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature-list li:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.feature-list strong{display:block;font-size:1rem;margin-bottom:.3rem}
+.feature-list span{color:var(--ink-2);font-size:.92rem}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.1rem 1.1rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.1rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.4rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .icon{flex:0 0 auto;transition:transform .25s ease;color:var(--brand)}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.is-open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:.2rem 0 1.5rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.03rem;top:.75rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.timeline strong{display:block;margin:.15rem 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* quote */
+.quote-box{
+  background:linear-gradient(135deg,#eef4fb,#ffffff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.6rem 1.5rem;box-shadow:var(--shadow);
+}
+.quote-box blockquote{margin:0 0 .8rem;font-size:1.02rem;color:var(--ink);line-height:1.85}
+.quote-box cite{font-style:normal;font-size:.88rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(150deg,#243f66,#3568a3 60%,#3f7bb8);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(36,63,102,.28);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.8vw,1.8rem);font-weight:800}
+.cta p{margin:0 auto 1.3rem;color:#d6e6f5;max-width:44em;font-size:.96rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#17283c;color:#c3d3e3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c3d3e3;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.9rem;margin:.2rem 0;color:#9fb5cb}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a9bf;
+}
+
+/* toast, modal, backtop */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,18px);
+  background:#1f3a5f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(23,40,60,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal.is-open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.6rem 1.5rem;width:min(460px,100%);
+  box-shadow:0 22px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal-box h3{margin-top:0;font-size:1.12rem}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;top:.6rem;right:.7rem;background:transparent;border:none;font-size:1.4rem;
+  line-height:1;cursor:pointer;color:var(--ink-2);
+}
+.modal-close:hover{color:var(--accent)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:150;
+}
+.backtop.is-show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* highlight for search results */
+.hit-empty{
+  display:none;background:var(--accent-soft);color:#93501a;border:1px solid #f0d5ba;
+  border-radius:12px;padding:.9rem 1.1rem;font-size:.92rem;margin-bottom:1.2rem;
+}
+.hit-empty.is-show{display:block}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{transform:none;max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-wrap{width:100%;margin-left:0}
+  .search-input{flex:1;width:auto}
+  .section{padding:2.3rem 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .gradient-hide{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.8rem 1.2rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.15rem}
+  .hero{padding:2.4rem 0 2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="97中文字幕97 首页">
+      <span class="logo-mark" aria-hidden="true">97</span>
+      97中文字幕97
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#resources">字幕资源</a>
+      <a href="#value">内容价值</a>
+      <a href="#workflow">协作流程</a>
+      <a href="#news">动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+      <div class="search-wrap">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索字幕专题" aria-label="搜索字幕专题">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>97中文字幕97：把每一句台词，都译成看得懂的中文</h1>
+        <p class="subtitle">97中文字幕97是一个专注影视中文字幕的中文站点，围绕字幕资源的整理、校对、时间轴与交流协作展开。我们相信，好的中文字幕不只是文字的搬运，而是让剧情、语气、文化梗在中文语境里自然落地，让观众在观看原声影视时没有理解门槛。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#resources">浏览字幕专题</a>
+          <a class="btn btn-ghost" href="#workflow">了解协作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>条已校对字幕条目</span></div>
+          <div><strong>460</strong><span>位注册志愿译者</span></div>
+          <div><strong>98.6%</strong><span>时间轴同步通过率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕放映画面，用于说明97中文字幕97在中文字幕观影场景中的应用" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">字幕资源</span>
+        <h2>97中文字幕97 精选字幕专题</h2>
+        <p>以下专题均由97中文字幕97编辑团队与志愿译校共同维护，覆盖不同类型的影视内容与字幕处理场景。你可以使用上方搜索框或下方标签筛选，快速定位感兴趣的字幕主题。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="按类别筛选字幕专题">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="剧情" type="button">剧情长片</button>
+        <button class="chip" data-filter="纪录" type="button">纪录片</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+        <button class="chip" data-filter="技术" type="button">字幕规范</button>
+      </div>
+
+      <div class="hit-empty" id="hitEmpty">没有找到匹配的字幕专题，请尝试更换关键词，例如“时间轴”“纪录片”或“术语表”。</div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="剧情">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=700&q=70" alt="电影剧照制作场景，展示97中文字幕97剧情长片字幕校对的讨论过程" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>剧情长片的语气与节奏翻译</h3>
+            <p>剧情片字幕最考验分寸：既要贴合人物说话的停顿，又要让中文读起来像真人对话。专题整理了97中文字幕97在语气词、省略号与断句上的处理经验。</p>
+            <div class="card-meta"><span class="tag">剧情</span><span class="tag accent">译校手册</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">128</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="自然风光航拍画面，对应97中文字幕97纪录片字幕中的解说词处理" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>纪录片解说词与术语表并置</h3>
+            <p>纪录片信息密度高，专业名词多。本专题介绍如何用统一术语表保持前后一致，并让97中文字幕97的注释式字幕在屏幕停留时间里足够读完。</p>
+            <div class="card-meta"><span class="tag">纪录</span><span class="tag accent">术语表</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">96</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=700&q=70" alt="色彩鲜明的动画风格画面，说明97中文字幕97动画字幕中的歌词语句排版" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>动画字幕的歌词分行与角色色</h3>
+            <p>动画常有角色歌曲与群像对白，字幕需要区分说话人。专题展示97中文字幕97如何以分行、标点与颜色标注处理合唱段落，避免观众看错对象。</p>
+            <div class="card-meta"><span class="tag">动画</span><span class="tag accent">排版技巧</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">153</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技术">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="桌面上的字幕文件与时间轴软件界面，对应97中文字幕97字幕时间轴校对场景" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>时间轴同步与帧率换算要点</h3>
+            <p>23.976、24、25、29.97 之间的帧率差异会让字幕整体偏移。本专题讲解97中文字幕97在导入、切割与对齐时使用的复核步骤，减少返工。</p>
+            <div class="card-meta"><span class="tag">规范</span><span class="tag accent">时间轴</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">211</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技术">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="笔记本与手写批注，展示97中文字幕97字幕校对清单的整理方式" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>字幕校对清单：从错字到标点</h3>
+            <p>一份可执行的字幕校对清单，能让志愿译者在短时间内查出错别字、半全角混用、书名号缺失等问题。清单已按97中文字幕97的实践修订三版。</p>
+            <div class="card-meta"><span class="tag">规范</span><span class="tag accent">校对</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">174</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="夜间城市街景电影感画面，对应97中文字幕97都市题材字幕中的口语表达" width="700" height="437" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>都市题材的口语化字幕边界</h3>
+            <p>俚语与网络梗如果照搬，观众会跳戏；如果过度改写，又失去原味。专题以多条实例说明97中文字幕97如何在可读性与忠实度之间取平衡。</p>
+            <div class="card-meta"><span class="tag">剧情</span><span class="tag accent">口语</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-label="点赞本专题">👍 <span class="count">87</span></button>
+            <button class="act save" type="button" aria-label="收藏本专题">☆ 收藏</button>
+            <button class="act share" type="button" aria-label="复制本专题链接">🔗 复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="value">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容价值</span>
+        <h2>为什么选择 97中文字幕97</h2>
+        <p>字幕看似只是屏幕下方的一行字，但它决定了观众能否顺畅理解剧情。97中文字幕97把字幕当成一项需要流程与标准的工作，从源头译稿到终版校验都有明确分工。</p>
+      </div>
+
+      <ul class="feature-list">
+        <li>
+          <strong>术语前后一致</strong>
+          <span>人物名、地名、机构名与专业词汇统一登记在术语库中，避免同一部作品里出现两种译法，让观众始终跟得上叙事。</span>
+        </li>
+        <li>
+          <strong>阅读速度可校准</strong>
+          <span>单行字数、每屏停留时间与换行位置都按中文阅读习惯设定，97中文字幕97对超速屏逐条标注并压缩冗余修饰。</span>
+        </li>
+        <li>
+          <strong>时间轴双重复核</strong>
+          <span>粗对与精对各一轮，重点检查连读、插话、画外音与片尾字幕，确保句读与画面动作对齐。</span>
+        </li>
+        <li>
+          <strong>格式兼容多种播放器</strong>
+          <span>输出前统一编码、行尾与样式，减少在常见播放器中出现乱码、错位或样式丢失的情况。</span>
+        </li>
+        <li>
+          <strong>志愿协作公开透明</strong>
+          <span>每条字幕的译、校、对轴记录可查，贡献者可回溯修改原因，新手也能据此学习。</span>
+        </li>
+        <li>
+          <strong>标注说明而非删减</strong>
+          <span>遇到文化典故或双关语，优选用简短注释保留信息，而不是简单省略，让内容不被稀释。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">协作流程</span>
+        <h2>97中文字幕97 的四步协作方式</h2>
+        <p>从译稿到上线，一条字幕通常经历四个阶段。每个阶段都有可检验的产出物，方便志愿译者之间交接与互相校对。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>领取与听写</h3>
+          <p>确认片源版本与帧率，完成初步听写或译稿导入，标记听不清的段落，为后续校对留下记号。</p>
+        </div>
+        <div class="step">
+          <h3>翻译与术语核对</h3>
+          <p>按语境翻译台词，与术语表比对姓名和专有名词，遇到歧义先记录再讨论，不急于定稿。</p>
+        </div>
+        <div class="step">
+          <h3>对轴与断句</h3>
+          <p>调整入点出点，控制每屏字数，处理叠句与交叉对白，确保动作与字幕出现时机吻合。</p>
+        </div>
+        <div class="step">
+          <h3>终校与发布</h3>
+          <p>通读全文检查错别字与标点，核对编码与样式，确认无误后归档并同步到资源目录。</p>
+        </div>
+      </div>
+
+      <div class="quote-box" style="margin-top:1.8rem">
+        <blockquote>“字幕的难点不在翻译一句话，而在于让观众忘记字幕的存在。当画面、声音和文字同时到达，人才会真正进入故事里。”</blockquote>
+        <cite>— 97中文字幕97 编辑组，校对原则摘录</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">站内动态</span>
+        <h2>近期字幕资讯与更新记录</h2>
+        <p>这里是97中文字幕97的更新动态，记录术语库修订、校对方法调整以及志愿译者招募等与字幕工作相关的信息。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+            <strong>术语库新增 320 条影视专有名词</strong>
+            <p>本轮补充涵盖医学、航空与法律题材，统一了常用缩写的首次出现写法与后续简称规则，减少同片内译法摇摆。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <strong>校对清单发布第三版</strong>
+            <p>新版增加了半全角混用检查、叠字处理与引号规范条目，并附上二十条常见误例的对照修改示范。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+            <strong>招募纪录片与动画方向志愿译者</strong>
+            <p>面向有双语能力、愿意长期参与校对的爱好者开放报名，需完成一份试译与一段对轴练习。</p>
+          </li>
+        </ol>
+        <div class="grid-3" style="grid-template-columns:1fr;gap:1.2rem">
+          <article class="card">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="影视放映厅内的观众席，对应97中文字幕97字幕观影体验的讨论" width="700" height="437" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3>大银幕与小屏幕的字幕差异</h3>
+              <p>投影设备与移动端屏幕对字号、对比度与边距的要求不同。97中文字幕97在样式模板中提供两套基线参数，尽量兼顾不同观看环境。</p>
+              <div class="card-meta"><span class="tag">观影体验</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="团队围桌讨论字幕校对的会议场景，展示97中文字幕97协作流程" width="700" height="437" loading="lazy">
+            </figure>
+            <div class="card-body">
+              <h3>一次校园字幕工作坊的回访</h3>
+              <p>参与者从零开始完成一段十分钟片段的听写、翻译与对轴，最终把返工率控制在一成以内，验证了流程化的训练有效。</p>
+              <div class="card-meta"><span class="tag">志愿活动</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于中文字幕的常见疑问</h2>
+        <p>以下问题来自97中文字幕97读者来信与社区讨论，整理成问答以便快速查阅。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item is-open">
+          <button class="faq-q" type="button" aria-expanded="true">字幕出现整体偏移，通常是什么原因？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>最常见的是片源帧率与字幕假设帧率不一致，例如 23.976 与 25 的换算误差会被整段放大。其次要检查片头是否含广告或片商标志，导致时间基准位移。97中文字幕97建议先核对时长与帧率，再做整体偏移修正，最后逐段抽查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一句话太长读不完，应该缩写还是拆行？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>优先拆行并保留关键信息，其次精简修饰词。判断标准是单屏停留时间内能否读完，一般以每秒四到五个汉字为参考。无论如何调整，都不应改变人物想表达的立场与信息点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">文化梗和专业术语应该怎么处理？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>能靠语境理解的梗可直接意译；需要背景知识的，用极短注释补充；术语则统一登记进术语表，首次出现给出中文全称，后续使用简称，保持全片一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手译者可以从哪类内容开始练手？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从对白清晰、语速平稳的短片或纪录片片段开始，先做听写与译稿，再尝试对轴。完成后再对照终稿核对差异，比一开始就处理群像对白更容易形成正确习惯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何加入 97中文字幕97 的志愿协作？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通过页面下方入口提交申请，附一段试译与对轴练习结果。审核通过后会分配入门任务，并有老成员带校对第一轮至第三轮，逐步熟悉规范。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>97中文字幕97 的定位与坚持</h2>
+        <p>97中文字幕97 由一群对语言和影像有热情的爱好者发起，围绕中文字幕的翻译、校对与应用积累经验。我们不追求数量堆砌，更在意每一条字幕是否读得顺、看得懂、站得住。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>我们做的事</h3>
+          <p>整理公开可查的字幕处理规范，维护术语库与校对清单，为志愿译者提供入门训练与互相校对的环境。同时把散落的经验沉淀为可复用的模板，让新加入的人少走弯路。</p>
+          <h3>我们的原则</h3>
+          <p>尊重原作表达的完整性，不用删减代替理解；尊重观众的阅读时间，不用堆字换取信息量；尊重协作者的劳动，每条修改都可追溯、可讨论。</p>
+        </div>
+        <div>
+          <h3>参与方式</h3>
+          <p>无论你是双语能力扎实的译者、熟悉时间轴的校对者，还是愿意帮忙整理归类资料的爱好者，都能在97中文字幕97找到合适的位置。我们更看重持续投入的耐心，而不是一次性的热情。</p>
+          <div class="cta-actions" style="justify-content:flex-start;margin-top:.8rem">
+            <button class="btn btn-primary" id="openApply" type="button">申请志愿协作</button>
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>让下一段原声，也有清晰的中文字幕</h2>
+        <p>从看懂一句台词开始，97中文字幕97 与你一起打磨字幕的每一个细节——语气、节奏、术语与时间轴，都值得认真对待。</p>
+        <div class="cta-actions">
+          <a class="btn btn-accent" href="#resources">查看字幕专题</a>
+          <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>97中文字幕97</h3>
+        <p>专注影视中文字幕的整理、校对与交流，把每一句台词译成看得懂的中文。</p>
+        <p>本站内容由志愿译者与编辑团队共同维护。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#resources">字幕资源</a></li>
+          <li><a href="#value">内容价值</a></li>
+          <li><a href="#workflow">协作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习资源</h3>
+        <ul>
+          <li><a href="#news">站内动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>字幕专题</h3>
+        <ul>
+          <li><a href="#resources">时间轴同步要点</a></li>
+          <li><a href="#resources">术语表并置</a></li>
+          <li><a href="#resources">字幕校对清单</a></li>
+          <li><a href="#resources">口语化字幕边界</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 97中文字幕97 · 中文字幕爱好交流站点</span>
+      <span>内容仅供参考与学习交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="applyModal" role="dialog" aria-modal="true" aria-labelledby="applyTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="关闭弹窗" data-close>×</button>
+    <h3 id="applyTitle">申请志愿协作</h3>
+    <p>请填写你希望参与的方向与简要经验，我们会通过你留下的方式联系安排试译。当前可提交的方向包括：听写、翻译、对轴、校对、术语整理。</p>
+    <p id="applyStatus" style="color:var(--brand);font-weight:600"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>稍后再说</button>
+      <button class="btn btn-primary" id="applySubmit" type="button">提交申请</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"97中文字幕97",
+  "url":"https://example.com/",
+  "description":"97中文字幕97 是中文字幕爱好交流站点，围绕影视中文字幕的整理、校对、时间轴与协作展开。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"97中文字幕97",
+  "url":"https://example.com/",
+  "description":"专注影视中文字幕的整理、校对、时间轴处理与志愿译者协作。",
+  "foundingDate":"2019-06-01",
+  "areaServed":"CN",
+  "knowsAbout":["中文字幕","字幕校对","时间轴同步","术语表"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateNavActive(){
+    var y = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('is-active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateNavActive, {passive:true});
+  updateNavActive();
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hitEmpty = document.getElementById('hitEmpty');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchText = (q === '') || text.indexOf(q) !== -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hitEmpty.classList.toggle('is-show', shown === 0);
+  }
+  searchInput.addEventListener('input', applyFilters);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('is-show');
+    }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('is-on');
+      countEl.textContent = on ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞本专题' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+    if(btn.classList.contains('share')){
+      var title = btn.closest('.card').querySelector('h3').textContent;
+      var url = window.location.href.split('#')[0] + '#resources';
+      copyText(url);
+      showToast('已复制「' + title.slice(0,10) + '…」链接');
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){ fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 复制站内链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href.split('#')[0]);
+    showToast('站点链接已复制，欢迎分享给同好');
+  });
+
+  /* ---------- 申请弹窗 ---------- */
+  var applyModal = document.getElementById('applyModal');
+  var openApply = document.getElementById('openApply');
+  var applySubmit = document.getElementById('applySubmit');
+  var applyStatus = document.getElementById('applyStatus');
+  function openModal(){
+    applyModal.classList.add('is-open');
+    applyStatus.textContent = '';
+    openApply.focus();
+  }
+  function closeModal(){
+    applyModal.classList.remove('is-open');
+  }
+  openApply.addEventListener('click', openModal);
+  applyModal.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close') || e.target === applyModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && applyModal.classList.contains('is-open')) closeModal();
+  });
+  applySubmit.addEventListener('click', function(){
+    applyStatus.textContent = '申请已提交，我们会在三个工作日内与你联系，请留意消息。';
+    showToast('申请已提交');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
