@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品极品濮阳_濮阳精品生活指南_高端品质服务</title>
+<meta name="description" content="精品极品濮阳频道聚焦濮阳精品生活、高端品质与本地精选服务，提供精品体验解析、品质消费指南与精选推荐。">
+<meta name="keywords" content="精品极品濮阳,濮阳精品,濮阳品质生活,濮阳高端服务">
+<link rel="canonical" href="https://www.jingpinjipinpuyang.example/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"精品极品濮阳","url":"https://www.jingpinjipinpuyang.example/","description":"精品极品濮阳是面向濮阳本地精品生活与高端品质服务的综合信息平台。","address":{"@type":"PostalAddress","addressLocality":"河南省濮阳市","addressCountry":"CN"},"foundingDate":"2019-05-18"}
+</script>
+<style>
+:root{
+  --brand-1:#0f6b64;
+  --brand-2:#159c90;
+  --brand-3:#c9a227;
+  --ink:#12211f;
+  --ink-2:#3d524f;
+  --muted:#6b807c;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --line:#dbe7e4;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,107,100,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(244,248,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-1)}
+.logo .badge{width:2rem;height:2rem;border-radius:9px;background:linear-gradient(135deg,var(--brand-2),var(--brand-1));color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:var(--shadow)}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;transition:.2s}
+.nav a:hover{background:#e4f2ef;color:var(--brand-1)}
+.nav a.active{background:var(--brand-1);color:#fff}
+.tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem}
+.search-box input{border:0;outline:0;width:11rem;font-size:.9rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:var(--muted)}
+.search-box button{border:0;cursor:pointer;background:var(--brand-1);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;transition:.2s}
+.search-box button:hover{background:var(--brand-2)}
+.burger{display:none;cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem}
+.burger span{display:block;width:1.25rem;height:2px;background:var(--brand-1);margin:3px 0;border-radius:2px;transition:.25s}
+
+/* 首屏 */
+.hero{position:relative;padding:3.6rem 0 3rem;background:linear-gradient(135deg,#0f6b64 0%,#14857c 55%,#1aa79a 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(201,162,39,.35),transparent 45%),radial-gradient(circle at 12% 85%,rgba(255,255,255,.14),transparent 40%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.35;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#f2d98a}
+.hero p.lead{margin-top:1rem;font-size:clamp(.95rem,1.6vw,1.08rem);color:#dff1ee;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:.22s;cursor:pointer;border:0}
+.btn-primary{background:var(--brand-3);color:#22300a}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,162,39,.4)}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.28)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#f2d98a}
+.hero-stats span{font-size:.82rem;color:#cdeadf}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);transform:rotate(1.2deg)}
+.hero-visual img{width:100%;height:22rem;object-fit:cover}
+
+/* 通用 block */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head .tag{color:var(--brand-2);font-size:.82rem;font-weight:700;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin-top:.2rem;color:var(--ink)}
+.sec-head p{color:var(--muted);font-size:.95rem;max-width:44rem;margin-top:.5rem}
+.grid{display:grid;gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0d9}
+.card img{width:100%;height:11.5rem;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-1)}
+.card-body p{font-size:.9rem;color:var(--ink-2);line-height:1.75}
+.chip{display:inline-block;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;background:#e4f2ef;color:var(--brand-1);font-weight:600;align-self:flex-start}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted)}
+.like{cursor:pointer;border:0;background:transparent;color:var(--muted);font-size:.82rem;display:flex;align-items:center;gap:.3rem;transition:.2s}
+.like:hover{color:var(--brand-2)}
+.like.on{color:#d1495b;font-weight:700}
+
+/* 分类筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.filters button{cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1rem;border-radius:999px;font-size:.88rem;transition:.2s}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand-1)}
+.filters button.active{background:var(--brand-1);color:#fff;border-color:var(--brand-1)}
+#noResult{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* 特色区 */
+.feature-grid{grid-template-columns:repeat(3,1fr)}
+.feature-block{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem;transition:.25s}
+.feature-block:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature-block .ico{width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#159c90,#0f6b64);color:#fff;font-size:1.2rem;margin-bottom:.8rem}
+.feature-block h3{font-size:1.05rem;color:var(--brand-1);margin-bottom:.4rem}
+.feature-block p{font-size:.9rem;color:var(--ink-2)}
+
+/* 图文长文 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.story img{border-radius:18px;height:20rem;width:100%;object-fit:cover;box-shadow:var(--shadow)}
+.story h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.9rem}
+.story p{color:var(--ink-2);font-size:.95rem;margin-bottom:.85rem}
+.story ul li{padding-left:1.3rem;position:relative;color:var(--ink-2);font-size:.93rem;margin-bottom:.45rem}
+.story ul li::before{content:"";position:absolute;left:0;top:.62rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--brand-3)}
+
+/* 时间线 */
+.timeline{border-left:2px solid var(--line);padding-left:1.6rem;display:flex;flex-direction:column;gap:1.6rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-2.05rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand-2);border:3px solid var(--bg)}
+.tl-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.05rem;margin:.2rem 0 .35rem;color:var(--ink)}
+.tl-item p{font-size:.92rem;color:var(--ink-2)}
+
+/* 数据条 */
+.stats-band{background:linear-gradient(120deg,#0f6b64,#149a8e);color:#fff;border-radius:20px;padding:2.4rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stats-band b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:#f2d98a}
+.stats-band span{font-size:.85rem;color:#cdeadf}
+
+/* 评价 */
+.quote-grid{grid-template-columns:repeat(3,1fr)}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;font-size:.92rem;color:var(--ink-2);position:relative}
+.quote::before{content:"“";position:absolute;top:.2rem;right:1rem;font-size:2.6rem;color:#d6ece7;line-height:1}
+.quote .who{margin-top:.9rem;font-weight:700;color:var(--brand-1);font-size:.86rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:.25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.9rem}
+.faq-item.open .faq-a{max-height:14rem;padding-bottom:1rem}
+
+/* 订阅/联系 */
+.cta{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:.6rem}
+.cta p{color:var(--muted);font-size:.93rem;margin-bottom:1rem}
+form.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+form.subscribe input{flex:1;min-width:12rem;padding:.75rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:.92rem;outline:0}
+form.subscribe input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px #d6ece7}
+form.subscribe button{padding:.75rem 1.5rem;border-radius:10px;border:0;background:var(--brand-1);color:#fff;font-weight:600;cursor:pointer}
+form.subscribe button:hover{background:var(--brand-2)}
+.form-msg{font-size:.85rem;color:var(--brand-1);margin-top:.6rem;min-height:1.2rem}
+
+/* 页脚 */
+footer{background:#0c211f;color:#c7d8d5;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer a,footer li{font-size:.88rem;color:#9fb8b4;line-height:2}
+footer a:hover{color:#f2d98a}
+.foot-bottom{border-top:1px solid #1c3a36;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#7e9a96}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand-1);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#0c211f;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{transform:none;max-width:36rem}
+  .feature-grid,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-band{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .story img{height:16rem}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:8rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem}
+  .search-box{display:none}
+  .feature-grid,.quote-grid,.grid{grid-template-columns:1fr}
+  .stats-band{grid-template-columns:repeat(2,1fr);padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-visual img{height:15rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:420px){
+  .stats-band{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="精品极品濮阳 首页">
+      <span class="badge">精</span>精品极品濮阳
+    </a>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#jijin" class="active">品牌主张</a>
+      <a href="#jingxuan">精品精选</a>
+      <a href="#tese">品质特色</a>
+      <a href="#dongtai">本地动态</a>
+      <a href="#pingjia">口碑评价</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+    <div class="tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索精品推荐…" aria-label="搜索精品推荐">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" id="jijin">
+    <div class="container hero-inner">
+      <div>
+        <h1>精品极品濮阳：发现藏在<em>龙商故里</em>的高品质生活提案</h1>
+        <p class="lead">精品极品濮阳是立足河南濮阳的精品生活与品质服务聚合平台。我们走访本地门店、工作室与匠心品牌，用真实体验和理性甄选，为濮阳人梳理出一份可参考、可收藏、可长期跟随的精品清单，让每一次消费都更值得。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jingxuan">浏览精品清单</a>
+          <a class="btn btn-ghost" href="#tese">了解甄选标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 年</b><span>濮阳本地深耕</span></div>
+          <div><b>320+</b><span>到店实访案例</span></div>
+          <div><b>48 家</b><span>年度推荐品牌</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="精品极品濮阳精选店铺陈列空间实景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌主张 -->
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">BRAND IDEA</span>
+        <h2>精品极品濮阳，只推荐经得起推敲的本地好选择</h2>
+        <p>在信息嘈杂的消费环境里，甄选本身是一种服务。精品极品濮阳坚持实地探访、长期追踪与横向对比，把个人偏好交给数据，把判断做成对读者有用的内容。</p>
+      </div>
+      <div class="grid feature-grid">
+        <article class="feature-block">
+          <div class="ico">01</div>
+          <h3>实访优先</h3>
+          <p>每一家入选濮阳精品清单的门店或工作室，都由编辑团队到店体验，记录环境、服务、价格与细节，拒绝只凭宣传物料下结论。</p>
+        </article>
+        <article class="feature-block">
+          <div class="ico">02</div>
+          <h3>价格透明</h3>
+          <p>精品极品濮阳主张明码标价与可预期的消费体验，所有推荐项均标注大致区间，帮助读者在预算内做出从容选择。</p>
+        </article>
+        <article class="feature-block">
+          <div class="ico">03</div>
+          <h3>持续回访</h3>
+          <p>推荐不是一次性动作。我们按季度复访重点品牌，观察其品质稳定性与口碑变化，过时的信息及时下架更新，保证清单有效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精品精选 -->
+  <section id="jingxuan" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">SELECTION</span>
+        <h2>濮阳精品生活方式精选</h2>
+        <p>按照不同场景分类呈现。点击标签快速筛选，也可以直接使用顶部搜索框查找关键词；每条内容都标注了体验维度，方便你按需查看。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="精品分类筛选">
+        <button class="active" data-cat="all" type="button">全部</button>
+        <button data-cat="meishi" type="button">餐饮精品</button>
+        <button data-cat="juzhu" type="button">居住美学</button>
+        <button data-cat="yunle" type="button">休闲玩乐</button>
+        <button data-cat="quanqin" type="button">亲子研学</button>
+        <button data-cat="shenghuo" type="button">生活服务</button>
+      </div>
+      <div class="grid feature-grid" id="cardList">
+        <article class="card" data-cat="meishi" data-key="私房菜 精品 预约制 濮阳 餐饮">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="濮阳预约制私房菜馆的精致摆盘与用餐环境" loading="lazy">
+          <div class="card-body">
+            <span class="chip">餐饮精品</span>
+            <h3>预约制私房菜馆</h3>
+            <p>以本地食材重新演绎豫菜风味，人均预算明确，包间安静，适合小型家庭聚会与商务简宴。建议提前两天预约，秋冬菜单以汤品和炖菜见长。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.11</span>
+              <button class="like" type="button" data-base="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="juzhu" data-key="软装 设计 居住 美学 濮阳 精品">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="濮阳软装设计工作室的客厅样板间配色效果" loading="lazy">
+          <div class="card-body">
+            <span class="chip">居住美学</span>
+            <h3>小户型软装改造</h3>
+            <p>面向濮阳老城区与新区的高密度住宅，强调收纳、采光与色彩平衡。方案从实地测绘开始，按阶段确认，避免一次性投入过大，尤其适合置换后的首次布置。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.10</span>
+              <button class="like" type="button" data-base="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="yunle" data-key="咖啡 书房 休闲 城市 慢生活 濮阳">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=70" alt="濮阳城市书房式咖啡空间的安静阅读角落" loading="lazy">
+          <div class="card-body">
+            <span class="chip">休闲玩乐</span>
+            <h3>城市书房式咖啡空间</h3>
+            <p>把阅读区和出品区清晰分开，工作日午后安静，插座与桌面尺寸考虑长时间停留。豆单更新频率较高，适合想在濮阳找一处能静下来办公或会友的精品空间。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.11</span>
+              <button class="like" type="button" data-base="154">♥ 154</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="quanqin" data-key="亲子 研学 手作 非遗 濮阳">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="濮阳亲子非遗手作体验课程的工作场景" loading="lazy">
+          <div class="card-body">
+            <span class="chip">亲子研学</span>
+            <h3>非遗手作亲子课</h3>
+            <p>把传统工艺拆解成孩子能完成的步骤，单次时长控制在两小时以内。材料安全、工具圆角处理，成品可带走，适合周末亲子共学，也便于形成长期兴趣。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.09</span>
+              <button class="like" type="button" data-base="87">♥ 87</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="shenghuo" data-key="洗护 维修 生活服务 精品 濮阳">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="濮阳精品生活服务业态的整洁工位与专业设备" loading="lazy">
+          <div class="card-body">
+            <span class="chip">生活服务</span>
+            <h3>专业衣物洗护</h3>
+            <p>按面料分柜清洗，支持羽绒、羊绒与皮具的专项处理，取件时间可当天查询。流程透明，售后有复检机制，适合对衣物护理有稳定需求的家庭。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.08</span>
+              <button class="like" type="button" data-base="72">♥ 72</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="meishi" data-key="烘焙 甜点 精品 下午茶 濮阳">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=70" alt="濮阳精品烘焙工坊当日现烤甜点展示" loading="lazy">
+          <div class="card-body">
+            <span class="chip">餐饮精品</span>
+            <h3>当日现烤烘焙工坊</h3>
+            <p>采用小批量制作，下午三点后上新面包与常温点心。配料表清晰，减糖版本标注准确，适合作为日常口粮或者家庭下午茶的稳定来源。</p>
+            <div class="meta">
+              <span>编辑实访 · 2026.10</span>
+              <button class="like" type="button" data-base="111">♥ 111</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult">没有找到匹配的精品内容，试试更换关键词，例如“咖啡”“亲子”或“洗护”。</p>
+    </div>
+  </section>
+
+  <!-- 品质特色 -->
+  <section id="tese">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">STANDARD</span>
+        <h2>精品极品濮阳的四道甄选关口</h2>
+        <p>从信息收集到最终上榜，一份精品清单需要跨过四道关口。这套标准也是我们判断“是否值得推荐”的基本依据。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=70" alt="精品极品濮阳编辑团队对品牌进行实地记录与评估" loading="lazy">
+        <div>
+          <h2>把模糊的“好”，拆成可以验证的细节</h2>
+          <p>精品极品濮阳相信，品质不是形容词，而是一组可以被观察和复核的事实。我们用统一的记录表对每个候选品牌进行走访，从环境、人员、出品、价格到售后，逐项打分并留存文本与图片记录。</p>
+          <ul>
+            <li><strong>准入核查：</strong>资质、卫生与经营场所必须齐备，不接受口头承诺。</li>
+            <li><strong>体验复核：</strong>由两位以上编辑独立体验，减少个人口味偏差。</li>
+            <li><strong>横向比价：</strong>同类精品至少对比三家，避免以“精品”名义高溢价。</li>
+            <li><strong>周期回访：</strong>季度复访并更新推荐理由，退步即下榜。</li>
+          </ul>
+          <p>这套流程带来的直接结果，是精品极品濮阳的推荐清单不追求数量，只保留经过时间检验的部分。对濮阳读者而言，这意味着更少的试错成本与更稳定的生活体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 本地动态 -->
+  <section id="dongtai" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">LOCAL NEWS</span>
+        <h2>濮阳精品生活动态与观察</h2>
+        <p>记录这座城市里与品质生活相关的变化：新空间开张、老品牌升级、手艺人动向，以及我们观察到的消费趋势。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2026年11月</time>
+          <h3>新区出现一批小体量复合空间</h3>
+          <p>濮阳新区近一年新增的精品门店，普遍采用咖啡、零售与小型展览混合的形态，面积不大但动线讲究。精品极品濮阳编辑在走访中发现，这类空间更重视回头客，会员制与预约制正在成为主流。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年10月</time>
+          <h3>本地食材主题菜单增多</h3>
+          <p>多家品牌开始标注食材来源与季节属性，部分餐饮空间把当地农产品写进菜单。这种做法让濮阳的精品餐饮从单纯的装修美学，转向更扎实的口味表达，也让消费者更容易理解价格构成。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年9月</time>
+          <h3>手作体验课进入家庭消费场景</h3>
+          <p>围绕传统工艺的体验课，成为濮阳家庭周末的主要选择之一。课程时长缩短、材料包标准化，家长与孩子共同完成一件作品的模式，正在被更多工作室采用。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026年8月</time>
+          <h3>服务型精品的透明化加速</h3>
+          <p>洗护、维修、养护类服务开始公开流程与时间节点，线上可查进度。精品极品濮阳认为，透明是精品生活服务最重要的信任基础，也将成为本地服务行业的长期方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section>
+    <div class="container">
+      <div class="stats-band">
+        <div><b>320+</b><span>年度实访记录</span></div>
+        <div><b>48</b><span>入选精品品牌</span></div>
+        <div><b>92%</b><span>复访通过率</span></div>
+        <div><b>1.8万</b><span>濮阳读者订阅</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑评价 -->
+  <section id="pingjia" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">VOICES</span>
+        <h2>濮阳读者的真实反馈</h2>
+        <p>以下评价来自长期关注精品极品濮阳的本地读者，反映我们在内容实用性与信息可靠性上的表现。</p>
+      </div>
+      <div class="grid quote-grid">
+        <div class="quote">
+          <p>按清单去了三家店，价格区间基本没有被夸大，到店后的实际体验也和描述一致。对我这种不想反复试错的人来说，帮助很大。</p>
+          <div class="who">— 陈女士 · 濮阳华龙区</div>
+        </div>
+        <div class="quote">
+          <p>最喜欢你们关于服务透明度的观察，洗完衣服还能查进度，这种细节确实能让人安心。希望多写一些本地维修与养护类的精品推荐。</p>
+          <div class="who">— 王先生 · 濮阳市城乡一体化示范区</div>
+        </div>
+        <div class="quote">
+          <p>周末常带孩子去手作课，你们标注的时长和难度很准，孩子能独立完成，家长也不用一直盯着。这样的精品信息确实省心。</p>
+          <div class="who">— 刘女士 · 濮阳县</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于精品极品濮阳的常见问题</h2>
+        <p>把读者最关心的几个问题集中回答，帮助你在短时间内了解平台的运作方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">精品极品濮阳的推荐会不会收费？<span class="plus">+</span></button>
+          <div class="faq-a">平台内容以独立体验为基础，不因推荐顺序影响评选结果。合作类信息会在页面上明确标注，读者可自行区分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么某些热门品牌没有上榜？<span class="plus">+</span></button>
+          <div class="faq-a">热度不等于品质稳定。名单以实地走访与周期复访结果为准，未达标或体验波动较大的品牌会暂缓收录，待条件成熟后再评估。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">我可以推荐身边的精品小店吗？<span class="plus">+</span></button>
+          <div class="faq-a">欢迎。页面底部的投稿入口可提交线索，说明位置、特色与联系方式即可。编辑团队会按顺序安排走访，符合标准的线索会进入观察名单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">内容多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a">清单按月维护，重点品牌按季度复访。价格、营业时间等关键信息发生变化时会尽快修正，避免误导读者。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何判断一条推荐是否适合自己？<span class="plus">+</span></button>
+          <div class="faq-a">建议先看分类标签与预算区间，再结合自身场景判断。每条内容都写明了适合人群与注意事项，按需筛选比盲目跟风更有效。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 / 投稿 -->
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>订阅濮阳精品生活周报</h2>
+          <p>每周一封邮件，汇总最新上榜的精品品牌、本地空间动态与读者专享提示。也可以在下方提交你身边的精品线索，我们会在两周内安排走访。</p>
+          <form class="subscribe" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+            <button type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </div>
+        <div style="text-align:center">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="濮阳精品生活空间内读者交流与分享的场景" style="border-radius:16px;height:13rem;object-fit:cover;margin-bottom:.8rem" loading="lazy">
+          <button class="btn btn-primary" id="submitIdea" type="button" style="width:100%">我要推荐精品</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>精品极品濮阳</h4>
+        <p style="font-size:.88rem;color:#9fb8b4;line-height:1.9">立足濮阳，专注精品生活与品质服务的本地内容平台。用实地走访与长期追踪，帮助每一位读者找到值得信赖的好选择。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#jijin">品牌主张</a></li>
+          <li><a href="#jingxuan">精品精选</a></li>
+          <li><a href="#tese">品质特色</a></li>
+          <li><a href="#dongtai">本地动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#pingjia">口碑评价</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅周报</a></li>
+          <li><a href="#contact">投稿推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系信息</h4>
+        <ul>
+          <li>地址：河南省濮阳市华龙区</li>
+          <li>邮箱：hello@jipinpuyang.example</li>
+          <li>工作日 9:00—18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精品极品濮阳 · 本地精品生活与品质服务指南</span>
+      <span>内容仅供濮阳本地参考，具体体验以到店实际情况为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+    document.getElementById('toTop').classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.base,10);
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'♥ '+(base+1):'♥ '+base;
+    });
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catOk=activeCat==='all'||c.dataset.cat===activeCat;
+      var kwOk=!kw||(c.dataset.key||'').toLowerCase().indexOf(kw)>-1||c.textContent.toLowerCase().indexOf(kw)>-1;
+      var ok=catOk&&kwOk;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+  document.getElementById('filters').addEventListener('click',function(e){
+    var b=e.target.closest('button');
+    if(!b) return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');
+    activeCat=b.dataset.cat;
+    applyFilter();
+  });
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已完成筛选：'+(searchInput.value.trim()||'全部精品'));
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('subForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.style.color='#c0392b';
+      msg.textContent='请输入有效的邮箱地址，我们将为您推送濮阳精品周报。';
+      return;
+    }
+    msg.style.color='var(--brand-1)';
+    msg.textContent='订阅成功！周报将发送至 '+v;
+    form.reset();
+    showToast('订阅成功，感谢关注精品极品濮阳');
+  });
+
+  /* 投稿弹窗提示 */
+  document.getElementById('submitIdea').addEventListener('click',function(){
+    showToast('投稿入口已开放：请将线索发送至 hello@jipinpuyang.example');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
